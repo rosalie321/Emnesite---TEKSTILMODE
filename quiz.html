@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find dit stof – TEKSTILMODE</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="/favicon_io/site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <div class="brand">
+                <a href="index.html">TEKSTILMODE</a>
+            </div>
+
+            <ul class="menu">
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="materialer.html">Materialer</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="om.html">Om</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <h1>Find dit perfekte stof</h1>
+        <p>Besvar et par hurtige spørgsmål og få et forslag til hvilket materiale, der passer bedst til dig.</p>
+
+        <section id="quiz">
+            <h2>Hvad er vigtigst for dig?</h2>
+            <button class="btn" onclick="showResult('bomuld')">Komfort</button>
+            <button class="btn" onclick="showResult('hoer')">Bæredygtighed</button>
+            <button class="btn" onclick="showResult('uld')">Pris og holdbarhed</button>
+
+            <div id="resultat" class="result"></div>
+        </section>
+    </main>
+
+    <script>
+        function showResult(valg) {
+            let tekst = "";
+            if (valg === "bomuld") {
+                tekst = "<h3>Dit perfekte stof er: Bomuld</h3><p>Bomuld er blødt, behageligt og nemt at vaske – ideelt til hverdag.</p>";
+            }
+            if (valg === "hoer") {
+                tekst = "<h3>Dit perfekte stof er: Hør</h3><p>Hør er naturligt, køligt og bæredygtigt – perfekt til sommer.</p>";
+            }
+            if (valg === "uld") {
+                tekst = "<h3>Dit perfekte stof er: Uld</h3><p>Uld holder længe i forhold til prisen, da det er en investering – godt hvis du vil have noget, der holder længe.</p>";
+            }
+            document.getElementById("resultat").innerHTML = tekst;
+        }
+    </script>
+</body>
+
+</html>
